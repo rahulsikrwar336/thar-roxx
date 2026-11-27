@@ -1,7 +1,7 @@
 {
- "versionCode": 19,
- "versionName": "3.8",
- "url": "TharRoxx-3.8.apk",
- "sha256": "d3ab0d4c5ec03e91cfd6607bb2ff21d426de67d6f4ca854e98efee78740fdbdc",
- "notes": "Diagnostics for crashes and voice search"
+ "versionCode": 20,
+ "versionName": "3.9",
+ "url": "TharRoxx-3.9.apk",
+ "sha256": "ef0c34445a7eee977e6b6f5a1a8aa3e5b9bb245c6e08cae2316a86fa63cbabaf",
+ "notes": "Shows what the iPhone link is doing"
 }
