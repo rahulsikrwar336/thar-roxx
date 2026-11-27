@@ -1,7 +1,7 @@
 {
- "versionCode": 18,
- "versionName": "3.7",
- "url": "TharRoxx-3.7.apk",
- "sha256": "d33902a5177548a894cce66969baec7a2bb4ffd82e5d59a7f97370abbacccb9d",
- "notes": "Updates now come from GitHub"
+ "versionCode": 19,
+ "versionName": "3.8",
+ "url": "TharRoxx-3.8.apk",
+ "sha256": "d3ab0d4c5ec03e91cfd6607bb2ff21d426de67d6f4ca854e98efee78740fdbdc",
+ "notes": "Diagnostics for crashes and voice search"
 }
