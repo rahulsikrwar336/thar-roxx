@@ -1,7 +1,7 @@
 {
- "versionCode": 22,
- "versionName": "4.1",
- "url": "TharRoxx-4.1.apk",
- "sha256": "8463ef2e256a04478b417cb7774c1f40559393e944f60c3944985388ef5f2689",
- "notes": "New look for Music, Settings and the song strip"
+ "versionCode": 23,
+ "versionName": "4.2",
+ "url": "TharRoxx-4.2.apk",
+ "sha256": "a86fbca3724064afec670141a1d7844cb803652eef51a6672a95cc263f627345",
+ "notes": "Voice search and place search through the iPhone, better address search"
 }
