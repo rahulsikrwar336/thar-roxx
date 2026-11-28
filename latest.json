@@ -1,7 +1,7 @@
 {
- "versionCode": 24,
- "versionName": "4.3",
- "url": "TharRoxx-4.3.apk",
- "sha256": "053a616db9a313e4571ce336c3e97cb483fd55e7b8c21126478a455806c21173",
- "notes": "Bluetooth music at start-up, voice and place search through the iPhone"
+ "versionCode": 25,
+ "versionName": "4.4",
+ "url": "TharRoxx-4.4.apk",
+ "sha256": "e87641f06d9650df9c56db4943f4b63e4da78191da2c11109901c2da9ed61ee5",
+ "notes": "Spotify playlists and search, speed alerts, Bluetooth music at start-up"
 }
