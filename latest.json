@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "versionName": "4.0",
- "url": "TharRoxx-4.0.apk",
- "sha256": "ec3cf1a60f0e8ea84474fcc270d6a9a039b5c94796d539945978a47240d4771d",
- "notes": "New look: dock, wallpaper, app icons"
+ "versionCode": 22,
+ "versionName": "4.1",
+ "url": "TharRoxx-4.1.apk",
+ "sha256": "8463ef2e256a04478b417cb7774c1f40559393e944f60c3944985388ef5f2689",
+ "notes": "New look for Music, Settings and the song strip"
 }
