@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "4.4",
- "url": "TharRoxx-4.4.apk",
- "sha256": "e87641f06d9650df9c56db4943f4b63e4da78191da2c11109901c2da9ed61ee5",
- "notes": "Spotify playlists and search, speed alerts, Bluetooth music at start-up"
+ "versionCode": 26,
+ "versionName": "4.5",
+ "url": "TharRoxx-4.5.apk",
+ "sha256": "8f4f7d7482ea27abe0c2d0ed8684593a8f00bb74f5c69b95413f0200435878aa",
+ "notes": "Presses the Bluetooth music button for you at start-up"
 }
