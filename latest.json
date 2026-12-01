@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "4.5",
- "url": "TharRoxx-4.5.apk",
- "sha256": "8f4f7d7482ea27abe0c2d0ed8684593a8f00bb74f5c69b95413f0200435878aa",
- "notes": "Presses the Bluetooth music button for you at start-up"
+ "versionCode": 27,
+ "versionName": "4.6",
+ "url": "TharRoxx-4.6.apk",
+ "sha256": "cffa9222458931737c22b675100458d1ac1b2955630708896fb0db3f729e88a2",
+ "notes": "Spotify: says clearly why a song did not start"
 }
